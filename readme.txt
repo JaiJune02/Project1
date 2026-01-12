@@ -1,1 +1,1 @@
-I eat apple
+I ate apple
